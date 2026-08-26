@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Brand Colors from Logo */
+  --primary-color: #118F95; /* Teal */
+  --primary-light: #25B0B8;
+  --primary-dark: #0B6A6E;
+  --secondary-color: #EBAE34; /* Gold/Yellow */
+  --accent-color: #F2C94C; 
+
+  /* Neutral Colors (Premium Theme) */
+  --bg-main: #F0F2F5; /* Darker, premium off-white */
+  --bg-secondary: #E8ECEF;
+  --bg-glass: rgba(255, 255, 255, 0.6);
+  --bg-card: rgba(255, 255, 255, 0.7);
+  
+  --text-main: #0F172A; /* Slate dark for readable text */
+  --text-secondary: #475569; /* Muted text */
+  --text-muted: #94A3B8;
+
+  /* Utility */
+  --border-color: rgba(255, 255, 255, 0.5); /* Lighter border for glass edge */
+  --border-radius-sm: 0.375rem;
+  --border-radius-md: 0.75rem;
+  --border-radius-lg: 1.5rem;
+  --border-radius-full: 9999px;
+  
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 20px -5px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 40px -10px rgba(0, 0, 0, 0.12);
+  --shadow-glow: 0 0 20px rgba(79, 70, 229, 0.3);
+
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-main);
+  background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23118F95' stroke-width='1.5' stroke-opacity='0.08'%3E%3Cpath d='M0,100 Q150,150 300,100 T600,100' /%3E%3Cpath d='M0,120 Q150,170 300,120 T600,120' /%3E%3Cpath d='M0,140 Q150,190 300,140 T600,140' /%3E%3Cpath d='M0,160 Q150,210 300,160 T600,160' /%3E%3Cpath d='M0,400 Q150,350 300,400 T600,400' /%3E%3Cpath d='M0,420 Q150,370 300,420 T600,420' /%3E%3Cpath d='M0,440 Q150,390 300,440 T600,440' /%3E%3Cpath d='M0,460 Q150,410 300,460 T600,460' /%3E%3C/g%3E%3Cg fill='none' stroke='%23EBAE34' stroke-width='1.5' stroke-opacity='0.08'%3E%3Cpath d='M100,0 Q150,150 100,300 T100,600' /%3E%3Cpath d='M120,0 Q170,150 120,300 T120,600' /%3E%3Cpath d='M140,0 Q190,150 140,300 T140,600' /%3E%3Cpath d='M160,0 Q210,150 160,300 T160,600' /%3E%3Cpath d='M400,0 Q350,150 400,300 T400,600' /%3E%3Cpath d='M420,0 Q370,150 420,300 T420,600' /%3E%3Cpath d='M440,0 Q390,150 440,300 T440,600' /%3E%3Cpath d='M460,0 Q410,150 460,300 T460,600' /%3E%3C/g%3E%3Cg fill='%23118F95' fill-opacity='0.12' font-family='Georgia, serif' font-size='26' font-style='italic' font-weight='bold'%3E%3Ctext x='50' y='80'%3Ef(x)%3C/text%3E%3Ctext x='450' y='120'%3Eπ%3C/text%3E%3Ctext x='250' y='300'%3E∑%3C/text%3E%3Ctext x='150' y='500'%3EE=mc²%3C/text%3E%3Ctext x='500' y='450'%3E∫%3C/text%3E%3Ctext x='350' y='200'%3Eφ%3C/text%3E%3Ctext x='80' y='250'%3Eλ%3C/text%3E%3Ctext x='300' y='550'%3EΔ%3C/text%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-main);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition-fast);
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Common Utilities */
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-panel {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+}
+
+.liquid-glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.4) 100%);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-bottom-color: rgba(255, 255, 255, 0.3);
+  border-right-color: rgba(255, 255, 255, 0.3);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--border-radius-full);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--border-radius-full);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.btn-secondary:hover {
+  background: rgba(6, 32, 43, 0.05);
+  border-color: var(--text-main);
+}
+
+.section-padding {
+  padding: 5rem 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  font-size: 1.1rem;
+}
+
+/* Micro-animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Delay classes for staggered animations */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }

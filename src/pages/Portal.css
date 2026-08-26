@@ -1,0 +1,170 @@
+.portal-page {
+  min-height: calc(100vh - 80px);
+  padding-top: 8rem;
+}
+
+.portal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.portal-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-light);
+}
+
+.portal-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.logout-btn {
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.logout-btn:hover {
+  background: rgba(239, 68, 68, 0.1);
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.dashboard-card {
+  padding: 2rem;
+  border-radius: var(--border-radius-lg);
+  transition: transform var(--transition-fast);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-light);
+}
+
+.card-icon-header {
+  width: 50px;
+  height: 50px;
+  background: rgba(7, 122, 125, 0.2);
+  border-radius: var(--border-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-card p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  min-height: 45px;
+}
+
+.text-link {
+  color: var(--primary-light);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity var(--transition-fast);
+}
+
+.text-link:hover {
+  opacity: 0.8;
+}
+
+.portal-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.portal-section {
+  padding: 2rem;
+  border-radius: var(--border-radius-lg);
+}
+
+.portal-section h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.announcement-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.announcement-list li {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.announcement-date {
+  font-weight: 600;
+  color: var(--primary-light);
+  min-width: 80px;
+  font-size: 0.9rem;
+}
+
+.announcement-text {
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.deadline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.deadline-list li {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.deadline-info h4 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.deadline-info p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 992px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .portal-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .portal-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
